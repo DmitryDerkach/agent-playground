@@ -1,0 +1,13 @@
+{
+  "name": "mortgage-calculator",
+  "version": "1.0.0",
+  "description": "Может рассчитывать ежемесячные платежи и графики погашения ипотеки",
+  "main": "src/mortgage.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["mortgage", "loan", "finance"],
+  "author": "",
+  "license": "MIT"
+}
