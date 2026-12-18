@@ -111,5 +111,13 @@ body {
 
     .menu-item {
         padding: 15px;
+        display: block;
+    }
+
+    #header,
+    #about,
+    #menu,
+    #contacts {
+        display: block;
     }
 }
